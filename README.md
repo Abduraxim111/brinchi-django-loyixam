@@ -1,0 +1,1 @@
+# brinchi-django-loyixam
